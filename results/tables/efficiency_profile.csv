@@ -1,0 +1,7 @@
+total_params,trainable_params,param_size_mb,gpu_single_ms,gpu_batch16_per_trace_ms,cpu_single_ms,peak_gpu_mem_mb,model_name
+451604,451604,1.723,3.909,0.64,18.058,150.02,PhaseNet-Scratch (Ours)
+253621,253621,0.967,4.135,0.518,22.274,166.51,SeisCNN (Ours)
+376885,376885,1.438,19.809,9.465,181.984,488.89,SeisSSM (Proposed)
+420661,51365,1.605,17.345,9.617,166.275,490.8,SeisSSM + LoRA (r=8)
+268443,268443,1.024,3.898,0.238,7.467,88.19,SeisBench PhaseNet (30s)
+376935,376935,1.438,14.044,1.265,28.653,97.51,SeisBench EQTransformer (60s)

@@ -1,0 +1,32 @@
+{
+  "total_traces": 10000,
+  "split_counts": {
+    "earthquake_local": {
+      "test": 1053,
+      "train": 4894,
+      "val": 1053
+    },
+    "noise": {
+      "test": 450,
+      "train": 2100,
+      "val": 450
+    }
+  },
+  "unique_events_per_split": {
+    "train": 4780,
+    "val": 1024,
+    "test": 1025
+  },
+  "eq_missing_p_picks": 0,
+  "eq_missing_s_picks": 0,
+  "p_pick_status_counts": {
+    "manual": 4923,
+    "autopicker": 1972,
+    "automatic": 105
+  },
+  "s_pick_status_counts": {
+    "manual": 4397,
+    "autopicker": 2520,
+    "automatic": 83
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "SeisSSM": {
+    "total_params": 376885,
+    "trainable_params": 376885
+  },
+  "SeisCNN": {
+    "total_params": 253621,
+    "trainable_params": 253621
+  },
+  "PhaseNetBaseline": {
+    "total_params": 451604,
+    "trainable_params": 451604
+  },
+  "SeisSSM_LoRA_r8": {
+    "total_params": 420661,
+    "trainable_params": 51365
+  }
+}

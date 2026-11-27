@@ -1,0 +1,19 @@
+{
+  "total_retained": 4753,
+  "split_breakdown": {
+    "earthquake_local": {
+      "adapt_train": 304,
+      "adapt_val": 38,
+      "test": 1411
+    },
+    "noise": {
+      "adapt_train": 2125,
+      "adapt_val": 470,
+      "test": 405
+    }
+  },
+  "adapt_unique_stations": 130,
+  "test_unique_stations": 87,
+  "test_eq_with_p": 1411,
+  "test_eq_with_s": 842
+}
