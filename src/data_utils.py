@@ -5,7 +5,10 @@ from __future__ import annotations
 from typing import Tuple
 import numpy as np
 import pandas as pd
-import h5py
+try:
+    import h5py
+except ImportError:
+    h5py = None
 import torch
 from torch.utils.data import Dataset
 from sklearn.model_selection import GroupShuffleSplit
